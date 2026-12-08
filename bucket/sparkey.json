@@ -1,12 +1,12 @@
 {
-  "version": "0.6.6",
+  "version": "0.6.7",
   "description": "Capture coding-agent sessions from Claude Code, Cursor, Codex, and more.",
   "homepage": "https://sparkey.ai",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://install.sparkey.ai/v0.6.6/sparkey-windows-x64.exe#/sparkey.exe",
-      "hash": "cb67686dfdd3ca6b1eb7be1cfb93e8edb33412a76121bccf13d7078e6a6f71a9"
+      "url": "https://install.sparkey.ai/v0.6.7/sparkey-windows-x64.exe#/sparkey.exe",
+      "hash": "87b13ba3409eff45d3b8a8767e035281b692b278968c4927bcf4f1084e437abc"
     }
   },
   "bin": "sparkey.exe",
